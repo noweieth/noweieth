@@ -5,6 +5,8 @@
 
 **Full-stack JavaScript developer.** I build the screens people see and the servers they never do. In crypto, that means trading bots, wallet tools and token websites on Solana, TON, Hyperliquid and EVM chains.
 
+**AI at my side since 2022.** I have worked with model after model, and I know how to shrink a company’s AI bill while the answers stay sharp.
+
 From the button a user taps to the block that records it, no wei is too small to get right.
 
 <p><strong>Frontend</strong><br>
@@ -21,6 +23,14 @@ From the button a user taps to the block that records it, no wei is too small to
 <img src="assets/postgresql.svg" alt="PostgreSQL" height="38">
 <img src="assets/redis.svg" alt="Redis" height="38">
 <img src="assets/grpc.svg" alt="gRPC" height="38"></p>
+
+<p><strong>AI</strong><br>
+<img src="assets/claude.svg" alt="Claude" height="38">
+<img src="assets/openai.svg" alt="OpenAI" height="38">
+<img src="assets/googlegemini.svg" alt="Gemini" height="38">
+<img src="assets/grok.svg" alt="Grok" height="38">
+<img src="assets/deepseek.svg" alt="DeepSeek" height="38">
+<img src="assets/cursor.svg" alt="Cursor" height="38"></p>
 
 <p><strong>Cloud</strong><br>
 <img src="assets/amazonaws.svg" alt="AWS" height="38">
